@@ -1,5 +1,5 @@
 /* Service worker: funciona sense connexió i s'actualitza en segon pla */
-const CACHE = 'viatges-v1';
+const CACHE = 'viatges-v2';
 const ASSETS = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 

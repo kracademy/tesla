@@ -1,6 +1,6 @@
 {
-  "name": "Viatges",
-  "short_name": "Viatges",
+  "name": "Tesla",
+  "short_name": "Tesla",
   "description": "Cost d'un viatge amb cotxe elèctric a partir del % de bateria, i repartiment entre els que hi aneu.",
   "lang": "ca",
   "start_url": "./",
